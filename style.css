@@ -1,0 +1,91 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial,sans-serif;
+
+}
+.main-container{
+
+width: 1140;
+height: 500px;
+margin: 0 auto;
+}
+
+.navbar{
+width: 100%;
+height: 100px;
+display:flex;
+justify-content: space-between;
+padding: 20px 0;
+
+}
+.banner-container{
+
+display: flex;
+background-color:#feeae9;
+border-radius: 20px;
+
+}
+.left-bannersection{
+
+
+padding: 50px;
+display: flex;
+flex-direction:column;
+justify-content: center;
+gap: 20px;
+width: 55%;
+}
+.price{
+    color: #ff1b74;
+}
+.banner-btn{
+
+width: 150px;
+padding: 10px 40px;
+
+background-color: #ff1b74;
+border:none ;
+border-radius: 5px;
+color: white;
+text-transform: uppercase;
+}
+.right-bannersection{
+    width: 40%;
+padding: 50px;
+background-color:#feeae9;
+
+}
+.category section{
+    width: 100%;
+    
+}
+.cards{
+
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    gap: 20px;
+}
+.card{
+
+    display: flex;
+    align-items: center;
+    background-color: #ff1b74;
+    width: 33%;
+    border-radius: 10px;
+justify-content: space-between;
+padding: 1opx 20px;
+}
+.watch{
+    background-color:goldenrod;
+}
+.bag{
+
+    background-color: #ff1b74;
+}
+.shoe{
+
+    background-color: blue;
+}
